@@ -1,23 +1,25 @@
-# LockIn - Assignment 1
+# LockIn - Tài liệu dự án (CO3043 · Nhóm L02_4everYung)
 
-LockIn nghiên cứu liệu lời hẹn tự học với bạn quen, có giờ rõ, RSVP và check-in, tạo đủ giá trị so với chat/lịch để người dùng chủ động quay lại.
+> **Cập nhật 24/12/2026:** Ứng dụng **LockIn v1.0.0** đã hoàn thiện triển khai trên Android 13+, phát hành APK công khai, hoàn tất kiểm thử 5 người dùng ngoài nhóm (`P02`–`P06`), giám sát Sentry + Supabase SQL và hợp nhất bản vá `v1.0.1` (`Lockin-FE#5`).
+> Xem tổng hợp mới nhất tại **[GitHub Wiki](https://github.com/Lockin-4everyung/lockin-mobile/wiki)** và trang **[21. Release v1.0.0 & Evaluation](https://github.com/Lockin-4everyung/lockin-mobile/wiki/21-Release-v1.0.0-and-Evaluation)**.
 
-**Bắt đầu tại [GitHub Wiki - Assignment 1](https://github.com/Lockin-4everyung/lockin-mobile/wiki).**
+## Hệ sinh thái sản phẩm (Assignment 3 - v1.0.0)
 
-| Điểm truy cập | Trạng thái ngày 20/10/2026 |
-|---|---|
-| [GitHub Organization](https://github.com/Lockin-4everyung) | Đã xác nhận đủ 4 thành viên theo danh sách nhóm cung cấp |
-| [Repository](https://github.com/Lockin-4everyung/lockin-mobile) | Public, chứa nguồn tài liệu và kế hoạch tiếp tục |
-| [GitHub Wiki](https://github.com/Lockin-4everyung/lockin-mobile/wiki) | Home, 19 trang nội dung, 2 trang evidence tổng hợp và navigation |
-| [GitHub Project - Board](https://github.com/orgs/Lockin-4everyung/projects/1/views/1) | 20 issue gắn 4 milestone; giữ 5 trạng thái do nhóm tạo |
-| [GitHub Project - All Tasks](https://github.com/orgs/Lockin-4everyung/projects/1/views/2) | Table với Title, Assignees, Status, Milestone |
-| [Evidence public](docs/research/survey-summary.md) | Tổng hợp ẩn danh từ 12 phản hồi; không chứa dữ liệu liên hệ |
-| [Project plan](docs/wiki/13-Project-Foundation-Plan.md) | Đã cập nhật phân công research, phân tích số liệu, thiết kế và GitHub setup; phần code/QA phần mềm chưa chốt |
-| [Figma - LockIn](https://www.figma.com/design/toEag0gceMnBkZudr5Yej0/LockIn) | Hùng (Hungg101) phụ trách; link do nhóm cung cấp |
-| [Project Architecture](docs/wiki/19-Project-Architecture.md) | React Native + Expo + TypeScript, Supabase; thiết kế cho MVP, chưa triển khai |
-| [Submission checklist](docs/wiki/15-Submission-Checklist.md) | Ghi rõ phần còn thiếu, không tuyên bố đã nộp |
+| Hạng mục | Liên kết | Ghi chú |
+|---|---|---|
+| **Mobile App (`Lockin-FE`)** | [Repository](https://github.com/Lockin-4everyung/Lockin-FE) · [Release APK v1.0.0](https://github.com/Lockin-4everyung/Lockin-FE/releases/tag/v1.0.0) | Expo SDK 58 / React Native 0.88 / TS, Mobile CI pass 41/41 tests |
+| **Backend (`lockin-backend`)** | [Repository](https://github.com/Lockin-4everyung/lockin-backend) · [Swagger API Docs](https://lockin-backend-mgme.onrender.com/api/docs) | NestJS 11 / Prisma 6 / Supabase PostgreSQL 17 / Mailjet HTTPS / Sentry |
+| **Landing Page** | [Trang giới thiệu live](https://lockin-4everyung.github.io/lockin-landing-page/) · [Repository](https://github.com/Lockin-4everyung/lockin-landing-page) | Tải APK, hướng dẫn cài đặt 4 bước Android 13+, kênh feedback |
+| **Poster A0 (PDF)** | [LockIn_A0_Poster.pdf (Google Drive)](https://drive.google.com/file/d/1mL_gDE903sldg2ds9lq7CARZ9D3tbF-W/view?usp=sharing) | Khổ ISO A0 kèm mã QR tải APK & Landing Page |
+| **Figma & Behance (A2)** | [Figma LockIn_MobileApp](https://www.figma.com/design/7Vm0iAHHDj2LtIL7AGjpC7/LockIn_MobileApp) · [Behance Case Study](https://www.behance.net/gallery/258989129/LockIn-Mobile-App-UIUX-Case-Study) | Thiết kế giao diện & kết quả usability test A2 |
+| **GitHub Project #1** | [Board](https://github.com/orgs/Lockin-4everyung/projects/1/views/1) · [All Tasks](https://github.com/orgs/Lockin-4everyung/projects/1/views/2) | 19/20 task `lockin-mobile` Done; `Lockin-FE#1` đã sửa (`PR #5`) |
+| **User Testing & Monitoring** | [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSeymKfYuWzOMaqU557EviiTlY2Ij6vxWmzIYd8Z4J3fXWtKWQ/viewform) · [Drive `MobileAppp`](https://drive.google.com/drive/folders/1Cf6MeFAtNHUrylF5VjWRe4waSCYhXzD7) · [`Monitoring-Evidence`](https://drive.google.com/drive/folders/1fqgP4Zy8EokjHHTTlLeBLdD8ZOAClSef?usp=sharing) | 5 tester ngoài nhóm (100% tác vụ, Usability 4,30/5, Reliability 4,60/5), Sentry 0 errors |
 
-Mobile là hướng để thử nghiệm. H1 về giá trị vượt công cụ hiện có vẫn **Investigate further**; chưa có interview/pilot, log dùng lại hoặc bằng chứng tăng hiệu quả học tập.
+---
+
+## Lưu trữ giai đoạn Assignment 1 (20/10/2026)
+
+Repo này lưu giữ toàn bộ tài liệu nghiên cứu sản phẩm (Product Discovery), khảo sát nền (đã mở rộng từ 12 lên **19 phản hồi** trên [Wiki Survey Summary](https://github.com/Lockin-4everyung/lockin-mobile/wiki/Survey-Summary)), đặc tả kiến trúc ban đầu và nguồn Wiki của dự án.
 
 ## Làm việc với bộ tài liệu
 
